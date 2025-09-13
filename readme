@@ -1,0 +1,27 @@
+# Crear un repositorio en GitHub desde VS Code
+
+1. Abre Visual Studio Code y tu proyecto.
+2. Abre la terminal integrada (`Ctrl + ``).
+3. Inicializa git (si no lo has hecho):
+    ```sh
+    git init
+    ```
+4. Haz tu primer commit:
+    ```sh
+    git add .
+    git commit -m "Primer commit"
+    ```
+5. Crea un repositorio nuevo en GitHub desde la web.
+6. Copia la URL del repositorio (por ejemplo: `https://github.com/tu-usuario/HackBite.git`).
+7. Conecta tu repositorio local con el de GitHub:
+    ```sh
+    git remote add origin https://github.com/tu-usuario/HackBite.git
+    ```
+8. Sube tus archivos:
+    ```sh
+    git push -u origin master
+    ```
+
+**Tip:** También puedes usar la extensión de GitHub en VS Code para crear y publicar repositorios directamente desde el editor.
+
+# ¡Listo!
